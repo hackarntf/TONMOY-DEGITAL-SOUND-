@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tonmoy Digital Sound | সাউন্ড ও লাইটিং সার্ভিস</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --card: #111827;
+      --accent: #f59e0b;
+      --accent-2: #38bdf8;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --border: #1f2937;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
+    header {
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
+      padding: 18px 8%; background: rgba(9, 13, 22, 0.92); position: sticky; top: 0; z-index: 10;
+      border-bottom: 1px solid var(--border);
+    }
+    .logo { font-size: 1.25rem; font-weight: 800; color: var(--accent); letter-spacing: 0.4px; }
+    nav a { color: var(--text); text-decoration: none; margin-left: 20px; font-size: 0.95rem; }
+    nav a:hover { color: var(--accent); }
+    .hero {
+      padding: 88px 8%; text-align: center;
+      background: radial-gradient(circle at top, rgba(245, 158, 11, 0.22), rgba(56, 189, 248, 0.08) 45%, var(--bg) 75%);
+    }
+    .badge {
+      display: inline-block; padding: 5px 12px; border-radius: 999px; font-size: 0.85rem;
+      background: rgba(245, 158, 11, 0.14); color: var(--accent); border: 1px solid rgba(245, 158, 11, 0.35);
+      margin-bottom: 16px;
+    }
+    .hero h1 { font-size: 2.35rem; margin-bottom: 14px; }
+    .hero p { color: #cbd5e1; max-width: 680px; margin: 0 auto 28px; }
+    .actions { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; background: var(--accent); color: #090d16;
+      padding: 12px 24px; border-radius: 8px; font-weight: 700; text-decoration: none;
+    }
+    .btn-outline {
+      display: inline-block; border: 1px solid var(--accent-2); color: var(--accent-2);
+      padding: 12px 22px; border-radius: 8px; font-weight: 700; text-decoration: none;
+    }
+    section { padding: 64px 8%; }
+    h2 { text-align: center; margin-bottom: 34px; font-size: 1.75rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card {
+      background: var(--card); padding: 24px; border-radius: 14px; border: 1px solid var(--border);
+    }
+    .card h3 { margin-bottom: 8px; color: var(--accent); }
+    .price { font-size: 1.55rem; font-weight: 800; color: var(--accent-2); margin: 10px 0; }
+    .muted { color: var(--muted); font-size: 0.93rem; }
+    ul { margin-top: 10px; padding-left: 18px; color: #cbd5e1; font-size: 0.93rem; }
+    li { margin-bottom: 6px; }
+    footer {
+      text-align: center; padding: 34px 8%; border-top: 1px solid var(--border); color: var(--muted);
+    }
+    footer a { color: var(--accent-2); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Tonmoy Digital Sound</div>
+    <nav>
+      <a href="#services">সার্ভিস</a>
+      <a href="#packages">প্যাকেজ</a>
+      <a href="#gear">ইকুইপমেন্ট</a>
+      <a href="#contact">বুকিং</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="badge">Live Sound • Subwoofers • DMX Stage Lighting</div>
+    <h1>ইভেন্ট, কনসার্ট ও অনুষ্ঠানের জন্য প্রফেশনাল সাউন্ড ও লাইটিং</h1>
+    <p>বিয়ে, সাংস্কৃতিক সন্ধ্যা, চার্চ/সার্ভিস প্রোগ্রাম, পিকনিক বা কর্পোরেট ইভেন্টে পরিষ্কার অডিও, পাওয়ারফুল বেস এবং ডায়নামিক স্টেজ লাইটিং।</p>
+    <div class="actions">
+      <a class="btn" href="https://wa.me/8801577716889?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%B8%E0%A6%BE%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%A1%20%E0%A6%93%20%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%9F%E0%A6%BF%E0%A6%82%20%E0%A6%AC%E0%A7%81%E0%A6%95%E0%A6%BF%E0%A6%82%20%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87%20%E0%A6%95%E0%A6%A5%E0%A6%BE%20%E0%A6%AC%E0%A6%B2%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87%E0%A5%A4" target="_blank" rel="noopener">WhatsApp-এ বুকিং করুন</a>
+      <a class="btn-outline" href="#packages">প্যাকেজ দেখুন</a>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2>আমাদের সেবাসমূহ</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>লাইভ সাউন্ড রিইনফোর্সমেন্ট</h3>
+        <p class="muted">ভোকাল, ব্যান্ড ও মাইক্রোফোনের জন্য ব্যালেন্সড মিক্সিং এবং ক্লিয়ার আউটপুট।</p>
+      </div>
+      <div class="card">
+        <h3>DMX স্টেজ লাইটিং</h3>
+        <p class="muted">মুভিং হেড, বিম, ওয়াশ ও প্রোগ্রামড সিনসহ স্টেজ ও ড্যান্সফ্লোর লাইটিং।</p>
+      </div>
+      <div class="card">
+        <h3>ইভেন্ট অপারেশন ও সাপোর্ট</h3>
+        <p class="muted">শুরু থেকে শেষ পর্যন্ত অন-সাইট সাউন্ড ও লাইট ইঞ্জিনিয়ারিং সাপোর্ট।</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="packages">
+    <h2>প্যাকেজসমূহ (আলোচনা সাপেক্ষে)</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>বেসিক প্রোগ্রাম</h3>
+        <div class="price">কাস্টম কোট</div>
+        <p class="muted">ছোট সভা, সেমিনার বা ঘরোয়া অনুষ্ঠানের জন্য।</p>
+        <ul>
+          <li>২টি টপ স্পিকার + মিক্সার</li>
+          <li>২টি কর্ডলেস/কর্ড মাইক্রোফোন</li>
+          <li>বেসিক স্টেজ ফিল লাইট</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>স্ট্যান্ডার্ড ইভেন্ট</h3>
+        <div class="price">কাস্টম কোট</div>
+        <p class="muted">বিয়ে, রিসেপশন বা কমিউনিটি প্রোগ্রামের জন্য।</p>
+        <ul>
+          <li>লাইন অ্যারে / টপ + সাবউফার সেটআপ</li>
+          <li>DMX কন্ট্রোলড মুভিং হেড ও PAR লাইট</li>
+          <li>অপারেটর ও সাউন্ডচেক</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>ফুল কনসার্ট / শো</h3>
+        <div class="price">কাস্টম কোট</div>
+        <p class="muted">বড় স্টেজ, DJ নাইট বা আউটডোর উৎসবের জন্য।</p>
+        <ul>
+          <li>হাই-পাওয়ার সাব ও অ্যাম্পলিফায়ার র‍্যাক</li>
+          <li>Sharpy / বিম / স্ট্রোব ও হেজ ইফেক্ট</li>
+          <li>ডেডিকেটেড সাউন্ড ও লাইট টিম</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="gear">
+    <h2>কাজের মান ও সেটআপ</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>মিক্সিং ও প্রসেসিং</h3>
+        <p class="muted">মাল্টি-চ্যানেল অ্যানালগ/ডিজিটাল মিক্সিং, ফিডব্যাক কন্ট্রোল ও ডাইনামিকস।</p>
+      </div>
+      <div class="card">
+        <h3>পাওয়ার ও সেফটি</h3>
+        <p class="muted">সঠিক লোড ব্যালেন্সিং, গ্রাউন্ডিং এবং নিরবচ্ছিন্ন ব্যাকআপ পরিকল্পনা।</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <p><strong>বুকিং ও যোগাযোগ:</strong> WhatsApp / কল: <a href="tel:+8801577716889">01577716889</a> | <a href="https://wa.me/8801577716889" target="_blank" rel="noopener">WhatsApp Chat</a> | এলাকা: চট্টগ্রাম ও আশপাশ</p>
+    <p class="muted">© ২০২৬ Tonmoy Digital Sound। সর্বস্বত্ব সংরক্ষিত।</p>
+  </footer>
+</body>
+</html>
